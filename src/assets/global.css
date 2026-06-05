@@ -1,0 +1,162 @@
+/* global.css - Estilos globales y variables de diseño para Ka'an Maps */
+/* Paleta de colores: verde naturaleza y azul caribe */
+:root {
+  --primary-green: #2c6e49;
+  --primary-green-dark: #1e4d32;
+  --primary-green-light: #4c8b6c;
+  --primary-blue: #4c9a8c;
+  --primary-blue-light: #6bb5a6;
+  --accent-sand: #f4e9d8;
+  --danger: #d9534f;
+  --warning: #f0ad4e;
+  --light-bg: #fafaf5;
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --transition: all 0.25s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eef2e6;
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+  color: #1f2e1c;
+  line-height: 1.5;
+}
+
+/* Contenedor principal de la app (se asigna desde App.vue) */
+#app {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Tarjeta base para componentes */
+.component-card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 30px;
+  box-shadow: var(--card-shadow);
+}
+
+/* Botones genéricos */
+button {
+  background: var(--primary-green);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+button:hover:not(:disabled) {
+  background: var(--primary-green-dark);
+  transform: translateY(-2px);
+}
+
+button.btn-secondary {
+  background: #cbd5c0;
+  color: #2c3e2b;
+}
+
+button.btn-secondary:hover {
+  background: #b8c4aa;
+}
+
+button.btn-danger {
+  background: var(--danger);
+}
+
+button.btn-danger:hover {
+  background: #c9302c;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Formularios */
+input, select, textarea {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border: 1px solid #d6ddd0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(76, 154, 140, 0.2);
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: var(--primary-green-dark);
+}
+
+/* Tablas responsivas */
+.table-responsive {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8d5;
+}
+
+th {
+  background-color: #f4f7ef;
+  color: var(--primary-green-dark);
+  font-weight: 600;
+}
+
+/* Mensajes vacíos */
+.empty-message {
+  text-align: center;
+  padding: 40px;
+  color: #8b9a7a;
+  font-style: italic;
+}
+
+/* Animaciones */
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.25s ease;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}
+
+/* Spinner de carga (opcional) */
+.loading-spinner {
+  text-align: center;
+  padding: 50px;
+  color: var(--primary-blue);
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}

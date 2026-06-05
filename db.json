@@ -1,0 +1,75 @@
+{
+  "producers": [
+    {
+      "id": "1",
+      "name": "Don Jacinto",
+      "location": "Felipe Carrillo Puerto",
+      "contact": "donjacinto@ejemplo.com"
+    },
+    {
+      "id": "2",
+      "name": "Cooperativa Maya",
+      "location": "José María Morelos",
+      "contact": "coop@ejemplo.com"
+    },
+    {
+      "name": "Cooperativa del Caribe",
+      "location": "Solidaridad",
+      "contact": "caribe@gmail.com",
+      "id": "2ldx8Q9Yvgg"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Miel orgánica",
+      "price": 120,
+      "producerId": "2"
+    },
+    {
+      "id": "2",
+      "name": "Cera de abeja",
+      "price": 80,
+      "producerId": 1
+    },
+    {
+      "id": "3",
+      "name": "Chicle maya",
+      "price": 55,
+      "producerId": 2
+    },
+    {
+      "name": "Miel Melipona",
+      "price": 100,
+      "producerId": "1",
+      "id": "8GnVSHEPfCU"
+    },
+    {
+      "name": "Artesanias del caribe mexicano",
+      "price": 35,
+      "producerId": "2ldx8Q9Yvgg",
+      "id": "k9gY_j1Orcs"
+    }
+  ],
+  "sales": [
+    {
+      "productId": "8GnVSHEPfCU",
+      "quantity": 5,
+      "date": "2026-06-05",
+      "id": "CP2iztWjbWI"
+    },
+    {
+      "productId": "k9gY_j1Orcs",
+      "quantity": 1,
+      "date": "2026-06-05",
+      "id": "HDNlGzH9KNo"
+    },
+    {
+      "productId": "8GnVSHEPfCU",
+      "quantity": 1,
+      "date": "2026-06-06",
+      "id": "U4E_pmwap8s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
